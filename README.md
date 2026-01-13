@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there! I'm Patryk 👋
 
-<!--
-**PatMaz999/PatMaz999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student with a strong engineering mindset. My passion lies in **designing scalable and high-performance software**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+* **Core Technologies:** `Java` • `Spring Boot` • `C++`
+
+* **🚀 Currently expanding my skillset in:**
+  * **Cloud Infrastructure:** `AWS`
+  * **Architecture:** `Microservices` • `Event-Driven Architecture`
+
+### 📂 Featured Projects
+
+* **⚙️ [Trybik](https://github.com/TrybikDevelopers/Trybik-backend)**: Student platform featuring a schedule parser, collaborative exam planner, and ECTS calculator.
+  * **Stack:** `Java` • `Spring Boot` • `MySQL`
+  * **Role:** Backend Developer & System Designer
+  * **Key Contribution:** Implemented application security using `Spring Security`.
+
+---
+<div align="center">
+  <small><i>⚠️ If Trybik is down, please check Cloudflare status before calling me.</i></small>
+</div>
