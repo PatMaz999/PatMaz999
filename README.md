@@ -1,16 +1,17 @@
 # Hi there! I'm Patryk 👋
 
-I'm a Computer Science student with a strong engineering mindset. My passion lies in **designing scalable and high-performance software**.
+I'm a Software Engineer & CS student with a strong engineering mindset. I believe that Object Oriented Programming & Domain Driven Design are the cure for everything.
 
 ---
 
 ### 🛠️ Tech Stack
 
 * **Core Technologies:** `Java` • `Spring Boot` • `C++`
+* **Architecture & Design:** `Domain-Driven Design` • `Hexagonal Architecture` • `Event-Driven Architecture`
 
-* **🚀 Currently expanding my skillset in:**
-  * **Cloud Infrastructure:** `AWS`
-  * **Architecture:** `Microservices` • `Event-Driven Architecture`
+**🚀 Currently expanding my skillset in:**
+* **Programming Language:** `Scala`
+* **Architecture:** `Microservices`
 
 ### 📂 Featured Projects
 
@@ -21,5 +22,5 @@ I'm a Computer Science student with a strong engineering mindset. My passion lie
 
 ---
 <div align="center">
-  <small><i>⚠️ If Trybik is down, please check Cloudflare status before calling me.</i></small>
+  <small><i>⚠️ Let's overengineer some simple projects for no reason.</i></small>
 </div>
